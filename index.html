@@ -87,7 +87,27 @@
   @media (max-width: 920px) { .nav-ticker { display: none; } }
 
   /* 2. COMPACT TOP HERO BANNER (TAGLINE + CV DOWNLOADS ONLY) */
+  .hero-wrapper {
+    position: relative;
+    width: 100%;
+    background: var(--bg-paper);
+    overflow: hidden;
+  }
+  .hero-peek-bot {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    height: 100%;
+    width: auto;
+    pointer-events: none;
+    z-index: 1;
+    mix-blend-mode: multiply;
+    -webkit-mask-image: linear-gradient(to left, #000 72%, transparent 100%);
+    mask-image: linear-gradient(to left, #000 72%, transparent 100%);
+  }
   .hero-banner {
+    position: relative;
+    z-index: 2;
     padding: 44px 5% 40px;
     max-width: 1320px;
     margin: 0 auto;
@@ -145,29 +165,12 @@
     gap: 10px;
     align-items: flex-end;
   }
-  .hero-right {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 14px;
-  }
-  .hero-bot-wrap {
-    width: 220px;
-    border-radius: 16px;
-    overflow: hidden;
-    border: 0px solid var(--border-light);
-    background: #FFFFFF;
-    box-shadow: 0 0px 0px rgba(10, 10, 10, 0.06);
-  }
-  .hero-bot-wrap video {
-    width: 100%;
-    height: auto;
-    display: block;
-    mix-blend-mode: multiply;
-  }
-  @media (max-width: 860px) {
-    .hero-right { align-items: flex-start; }
-    .hero-bot-wrap { width: 170px; }
+  @media (max-width: 960px) {
+    .hero-peek-bot {
+      height: 65%;
+      right: -10px;
+      opacity: 0.32;
+    }
   }
   .btn-pill {
     padding: 12px 20px;
@@ -772,29 +775,31 @@
     </div>
   </nav>
 
-  <header class="hero-banner">
-    <div class="hero-left">
-      <div class="status-bar">
-        <span class="live-dot"></span>
-        <span>FAN LI • HONG KONG SAR • AVAILABLE IMMEDIATELY</span>
-      </div>
-      <h1 class="hero-headline">
-        Bridging <em>creative craft</em>, <span class="sans-heavy">OMNICHANNEL DELIVERY</span>, and <em>applied GenAI workflows.</em>
-      </h1>
-    </div>
+  <section class="hero-wrapper">
+    <img
+      src="https://raw.githubusercontent.com/coolbady/portfolio-site/main/assets/fanibot_peek_right_wave_v2.jpg"
+      alt=""
+      aria-hidden="true"
+      class="hero-peek-bot"
+    >
 
-    <div class="hero-right">
-      <div class="hero-bot-wrap">
-        <video autoplay loop muted playsinline preload="auto" aria-label="AI mascot animation">
-          <source src="https://raw.githubusercontent.com/coolbady/portfolio-site/main/assets/hero_bot.mp4" type="video/mp4">
-        </video>
+    <header class="hero-banner">
+      <div class="hero-left">
+        <div class="status-bar">
+          <span class="live-dot"></span>
+          <span>FAN LI • HONG KONG SAR • AVAILABLE IMMEDIATELY</span>
+        </div>
+        <h1 class="hero-headline">
+          Bridging <em>creative craft</em>, <span class="sans-heavy">OMNICHANNEL DELIVERY</span>, and <em>applied GenAI workflows.</em>
+        </h1>
       </div>
+
       <div class="cta-cluster">
         <a href="https://drive.google.com/file/d/11vmt_G4OiFJzlxWFTUPiMnXW6iW-kWnU/view?usp=sharing" target="_blank" class="btn-pill btn-black">↓ CV: PM &amp; GenAI Ops</a>
         <a href="https://drive.google.com/file/d/1G-36E85cDFDTsuyz2cpKQr9dbZOUK_R_/view?usp=sharing" target="_blank" class="btn-pill btn-ghost">↓ CV: Creative &amp; Multimedia</a>
       </div>
-    </div>
-  </header>
+    </header>
+  </section>
 
   <section id="work" class="terminal-section">
     <div class="terminal-inner">
