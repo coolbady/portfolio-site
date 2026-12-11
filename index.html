@@ -771,7 +771,7 @@
         <h2 class="sec-title-serif">Showcase</h2>
         <div class="filter-bar">
           <span class="filter-label">FILTER:</span>
-          <button class="f-btn active" data-filter="all" onclick="filterCards('all', this)">ALL (09)</button>
+          <button class="f-btn active" data-filter="all" onclick="filterCards('all', this)">ALL (10)</button>
           <button class="f-btn" data-filter="ai" onclick="filterCards('ai', this)">AI &amp; POCS</button>
           <button class="f-btn" data-filter="video" onclick="filterCards('video', this)">VIDEO &amp; 3D</button>
           <button class="f-btn" data-filter="ops" onclick="filterCards('ops', this)">CRM &amp; SEO</button>
@@ -874,7 +874,7 @@
       reachBadge: "#Social Content",
       title: "Social Content",
       subtitle: "Communications In Visual",
-      thumbUrl: `${RAW_BASE}/assets/social/social_thumb.jpg`,
+      thumbUrl: `${RAW_BASE}/assets/thumbs/social_thumb.jpg`,
       kpis: [
         "BAU Social Content",
         "Social Campaign Promote",
@@ -1058,7 +1058,7 @@
       tag: "#AI & DATA POC",
       title: "Alpha Desk Live",
       subtitle: "Real-Time Financial Intelligence Terminal",
-      thumbUrl: `${RAW_BASE}/assets/alpha%20desk/thumb3.jpg`,
+      thumbUrl: `${RAW_BASE}/assets/thumbs/alpha_thumb.jpg`,
       kpis: [
         "Automated Pre-Market Briefs",
         "Sentiment + Multi-Index Feeds",
@@ -1083,17 +1083,17 @@
       cat: "ai",
       tag: "#AUTOMATION POC",
       title: "TenderWatch UK",
-      subtitle: "15-Min Public Procurement Alert Pipeline",
-      thumbUrl: `${RAW_BASE}/assets/tender%20watch/thumb_v1.jpg`,
+      subtitle: "15-Min Procurement Pipeline, CPV Tools & Briefings",
+      thumbUrl: `${RAW_BASE}/assets/thumbs/thumb_v1.jpg`,
       kpis: [
-        "15-Min UK Contracts Finder Polling",
-        "SQLite Deduplication + Telegram VIP/Preview",
-        "Whop Subscription Automation + Apollo & GSC Setup"
+        "15-Min Contracts Finder Polling",
+        "CPV Finder + 6 Sector Hubs + Daily Briefings",
+        "7-Day Email Drip + Whop Billing + AIO/GEO"
       ],
       gallery: [
         {
           url: `${RAW_BASE}/assets/tender%20watch/1.png`,
-          caption: "01 // Landing Experience — 15-Min Contracts Finder Polling & Freemium Funnel"
+          caption: "01 // Landing Experience — 15-Min Contracts Finder Polling & 7-Day Email Trial Funnel"
         },
         {
           url: `${RAW_BASE}/assets/tender%20watch/2.png`,
@@ -1101,32 +1101,35 @@
         },
         {
           url: `${RAW_BASE}/assets/tender%20watch/3.png`,
-          caption: "03 // Dual-Channel Delivery — Telegram VIP Push & Mobile-Optimized Email Alerts"
+          caption: "03 // Dual-Channel Delivery — Telegram VIP Push & Resend Lifecycle Email Alerts"
         },
         {
           url: `${RAW_BASE}/assets/tender%20watch/4.png`,
-          caption: "04 // Organic Acquisition — SEO & GEO Pillar Guide for UK Public Procurement"
+          caption: "04 // Organic Acquisition — CPV Code Finder, Sector Hubs, Daily Briefings & AIO Guide"
         },
-        { url: `${RAW_BASE}/assets/crm_SEO/tenderwatch_GSC_performance.png`, caption: "05 // Google Search Console — Live search indexing & early impression tracking reference" },
+        {
+          url: `${RAW_BASE}/assets/crm_SEO/tenderwatch_GSC_performance.png`,
+          caption: "05 // Google Search Console — Live Search Indexing & Generative AI Features Tracking"
+        }
       ],
       artClass: "art-lime",
       artHeading: "TenderWatch<br><em>UK Monitor</em>",
-      problem: "Manual tracking of UK Contracts Finder notices causes SMEs to miss relevant public tenders or lose bid preparation time.",
-      solution: "Built an automated ingestion pipeline polling UK procurement feeds every 15 minutes, tagging buyer sectors, and dispatching instant Telegram & email alerts. Also configured sitemap submission, Google Search Console tracking, and early search indexing checks to support discoverability.",
+      problem: "Manual tracking of UK Contracts Finder notices causes SMEs to miss relevant public tenders, misclassify CPV codes, or lose bid preparation time.",
+      solution: "Built and deployed an automated UK procurement intelligence PoC on tenderwatch-uk.co.uk (Railway EU West). Polls Contracts Finder every 15 minutes with SQLite deduplication, dispatching Telegram VIP and automated Resend 7-day trial/drip emails tied to Whop billing. Expanded organic acquisition with an interactive CPV Code Finder, 6 programmatic sector hubs, daily GOV.UK briefings, JSON-LD schema, and llms.txt validated in Google Search Console.",
       liveUrl: "https://tenderwatch-uk.co.uk/",
-      liveLabel: "Launch Live PoC ↗"
+      liveLabel: "Visit Live PoC ↗"
     },
     {
       id: "bmv-watch",
       cat: "ai",
       tag: "#AUTOMATION POC",
       title: "BMVWatch UK",
-      subtitle: "Below-Market-Value Property Tracker",
+      subtitle: "30-Min BMV Tracker, BRRR Calculator & Briefings",
       thumbUrl: `${RAW_BASE}/assets/thumbs/BMV_thumb.jpg`,
       kpis: [
-        "Live Below-Market Discount Scoring",
-        "Motivated Deal Tags",
-        "Live Web PoC & Signal Grid"
+        "30-Min Polling (5,000+ UK Listings)",
+        "2026 England SDLT & BRRR Calculator",
+        "Daily Briefings + Email Funnel"
       ],
       gallery: [
         {
@@ -1137,10 +1140,10 @@
       ],
       artClass: "art-sky",
       artHeading: "BMVWatch<br><em>Signal Grid</em>",
-      problem: "Spotting genuine price reductions, chain-free, or auction deals across UK cities requires continuous baseline filtering.",
-      solution: "Created a live listing tracker calculating percentage drops and surfacing motivated signals (#PriceReduced, #Auction, #ChainFree) in a filterable card grid.",
-      liveUrl: "https://web-production-d0fd61f9.up.railway.app/",
-      liveLabel: "Launch Live PoC ↗"
+      problem: "UK Buy-to-Let and BRRR investors waste hours manually cross-checking asking-price drops, motivated-seller signals, and 2026 Stamp Duty Land Tax (SDLT) surcharges across fragmented portals.",
+      solution: "Built and deployed an end-to-end automated UK property intelligence PoC on bmvwatch.co.uk. Polls Rightmove every 30 minutes across Manchester, Liverpool, Birmingham, and Leeds to score 10%+ cumulative reductions and motivated tags (#Repossessed, #Probate, #Auction), paired with an interactive 2026 England SDLT & BRRR Deal Calculator, daily automated UK market briefings, programmatic city/strategy hubs, and a Resend email trial funnel.",
+      liveUrl: "https://bmvwatch.co.uk/",
+      liveLabel: "Visit Live PoC ↗"
     },
     {
       id: "crm-ops",
@@ -1159,7 +1162,7 @@
         { url: `${RAW_BASE}/assets/crm_SEO/crm-localization-omnichannel-qa.jpg`, caption: "04 // Master copy adaptation across HK, TW & KR, omnichannel asset sync, and pre-launch QA governance" }
       ],
       subtitle: "Multi-Market Rollouts (HK / TW / KR)",
-      thumbUrl: "https://github.com/coolbady/portfolio-site/blob/main/assets/thumbs/CRM-SEO_thumb.jpg?raw=true",
+      thumbUrl: `${RAW_BASE}/assets/thumbs/CRM-SEO_thumb.jpg`,
       artClass: "art-sky",
       artHeading: "Enterprise<br><em>CRM &amp; Localization</em>",
       solution: "Standardized multi-market CRM and omnichannel delivery (eDM, SMS/MMS, LINE OA) across HK, TW, and KR for global luxury beauty under strict brand governance. Unified monthly flighting calendars, exclusion hygiene (high-value B&M, 3PP, opt-outs), behavioral lifecycle triggers, and modular template QA—eliminating placeholder and link errors across simultaneous launch waves.",
@@ -1183,7 +1186,7 @@
         { url: `${RAW_BASE}/assets/crm_SEO/tenderwatch_GSC_AIO_performance.png`, caption: "04 // Generative AI features visibility validation on independent UK web PoC" },
       ],
       subtitle: "APAC Regulated Content & 2026 AI Search",
-      thumbUrl: "https://github.com/coolbady/portfolio-site/blob/main/assets/thumbs/SEO_thumb.jpg",
+      thumbUrl: `${RAW_BASE}/assets/thumbs/SEO_thumb.jpg`,
       artClass: "art-sky",
       artHeading: "Enterprise SEO &amp;<br><em>2026 AIO Systems</em>",
       solution: "Coordinated cross-border production teams for regulated APAC insurance SEO content under strict legal and compliance sign-off, then applied those governance principles to independent UK web PoCs (TenderWatch UK & BMVWatch UK). Engineered crawlable SSR hydration, programmatic sector/city hubs, interactive utility tools, JSON-LD schema, and llms.txt manifests validated via Google Search Console and AI-visibility audits.",
